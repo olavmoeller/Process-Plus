@@ -1,0 +1,18 @@
+# Training data folder
+training data/
+
+# Models folder
+models/
+
+# PowerPoint presentation
+Process+.pptx
+
+# Application outputs
+application and leaderboards/output/
+
+# Python cache
+application and leaderboards/__pycache__/
+
+# CSV and JSON files in applications folder
+application and leaderboards/*.csv
+application and leaderboards/*.json
